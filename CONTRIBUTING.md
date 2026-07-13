@@ -88,4 +88,4 @@ Importers are modular and structured as separate commands/files:
 
 ## Support
 
-If you have questions, face issues with a migration, or want to suggest new importers, please open an issue in this repository or contact us at [shakyasmreta@gmail.com](mailto:shakyasmreta@gmail.com).
+If you have questions, face issues with a migration, or want to suggest new importers, please open an issue in this repository or email [support@tokensentinel.dev](mailto:support@tokensentinel.dev).

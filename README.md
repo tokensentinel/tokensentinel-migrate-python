@@ -163,4 +163,4 @@ MIT. See [LICENSE](./LICENSE).
 
 - The TokenSentinel SDK lives at [github.com/tokensentinel/tokensentinel-sdk-python](https://github.com/tokensentinel/tokensentinel-sdk-python).
 - The official website is [tokensentinel.dev](https://tokensentinel.dev).
-- For questions, bug reports, or support with a stuck migration, please file an issue in this repository or contact us at [shakyasmreta@gmail.com](mailto:shakyasmreta@gmail.com).
+- For questions, bug reports, or support with a stuck migration, please file an issue in this repository or email [support@tokensentinel.dev](mailto:support@tokensentinel.dev).
