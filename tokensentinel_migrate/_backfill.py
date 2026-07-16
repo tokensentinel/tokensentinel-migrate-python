@@ -166,7 +166,7 @@ def _post_with_retry(
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
-        "User-Agent": f"tokensentinel-migrate/0.1.0 (sdk {sdk_version})",
+        "User-Agent": f"tokensentinel-migrate/0.1.2 (sdk {sdk_version})",
     }
 
     last_exc: BaseException | None = None

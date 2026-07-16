@@ -357,7 +357,7 @@ class LangSmithImporter:
             "X-API-Key": self.api_key,
             "Content-Type": "application/json",
             "Accept": "application/json",
-            "User-Agent": "tokensentinel-migrate/0.1.0",
+            "User-Agent": "tokensentinel-migrate/0.1.2",
         }
 
         rate_limited_count = 0

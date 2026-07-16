@@ -329,7 +329,7 @@ class HeliconeImporter:
         headers = {
             "Authorization": f"Bearer {self.api_key}",
             "Content-Type": "application/json",
-            "User-Agent": "tokensentinel-migrate/0.1.0",
+            "User-Agent": "tokensentinel-migrate/0.1.2",
         }
 
         rate_limited_count = 0

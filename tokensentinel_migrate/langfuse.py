@@ -379,7 +379,7 @@ class LangfuseImporter:
         headers = {
             "Authorization": self._auth_header(),
             "Accept": "application/json",
-            "User-Agent": "tokensentinel-migrate/0.1.0",
+            "User-Agent": "tokensentinel-migrate/0.1.2",
         }
 
         rate_limited_count = 0

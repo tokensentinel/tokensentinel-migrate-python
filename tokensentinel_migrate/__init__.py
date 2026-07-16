@@ -22,7 +22,7 @@ from tokensentinel_migrate.helicone import (
     migrate_helicone,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.2"
 __all__ = [
     "HeliconeImporter",
     "MigrationSummary",

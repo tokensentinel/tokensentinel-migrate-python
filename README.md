@@ -133,13 +133,7 @@ LangSmith gotchas:
 - **Cursor pagination, not page numbers.** The importer keeps re-POSTing the `cursor` from the previous response until the server hands back `cursors.next == null`. There's no way to know up front how many pages a date range will produce.
 - **Provider inference is heuristic.** LangSmith's `_type` field (`anthropic-chat`, `chat-openai`, etc.) drives a regex match; the model-name fallback (`claude` → anthropic, `gpt` → openai, …) catches non-standard `_type` values.
 
-## Roadmap
-
-| Importer | Status | When |
-| --- | --- | --- |
-| Helicone | shipping in v0.1.0 | now |
-| Langfuse | shipping in v0.2.0 | now |
-| LangSmith | shipping in v0.2.0 | now |
+## FYI
 
 Each importer is a separate subcommand under `python -m tokensentinel_migrate` and a separate module under `tokensentinel_migrate/`. The shared infrastructure (`_backfill.py` and `_retroactive.py`) is provider-agnostic; adding a new importer is a couple-of-hundred lines of `fetch + normalise + pagination` glue.
 
@@ -163,4 +157,4 @@ MIT. See [LICENSE](./LICENSE).
 
 - The TokenSentinel SDK lives at [github.com/tokensentinel/tokensentinel-sdk-python](https://github.com/tokensentinel/tokensentinel-sdk-python).
 - The official website is [tokensentinel.dev](https://tokensentinel.dev).
-- For questions, bug reports, or support with a stuck migration, please file an issue in this repository or contact us at [shakyasmreta@gmail.com](mailto:shakyasmreta@gmail.com).
+- For questions, bug reports, or support with a stuck migration, please file an issue in this repository or email [support@tokensentinel.dev](mailto:support@tokensentinel.dev).
